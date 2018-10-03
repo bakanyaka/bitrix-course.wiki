@@ -6,3 +6,4 @@ bitrix/components/bitrix/sale.personal.profile.list/class.php
 bitrix/components/bitrix/tasks.departments_overview/class.php
 
 bitrix/components/bitrix/app.placement/class.php
+bitrix/components/bitrix/forum.comments/class.php
